@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Paradox Game</title>
+    <link rel="stylesheet" href="game.css">
+   
+</head>
+
+<body>
+    <div>
+        <div class="gamebg">
+            <img src="./assets/backGround2.png" alt="">
+        </div>
+
+        <!--GAME MENU-->
+        <button id="menuBtn" class="menuBtn"><span></span></button>
+
+        <div class="menuPanel" id="menuPanel">
+            <div class="menuContent">
+                <h2>GAME MENU</h2>
+                <button class="resumeBtn" id="resumeBtn">RESUME</button>
+                <button class="creditsBtn" id="creditsBtn">CREDITS</button>
+                <button onclick="location.href='../index/index.html'" class="exitBtn" id="exitBtn">EXIT</button>
+            </div>
+        </div>
+
+        <div class="creditsPanel" id="creditsPanel">
+        <div class="creditsContent">
+            <h1>CREDITS</h1>
+            <p>
+                Game Design/Programming:<br>
+                De Castro, Jevsson G.<br>
+                <br><br>
+                Story & Dialogue/ArtWork & UI:<br>
+                Bantugan, Jamie D.<br>
+            </p>
+            <button class="closeCredits" id="closeCredits">CLOSE</button>
+        </div>
+    </div>
+        
+
+        <!--Char Selection/pilian ng character-->
+        <div class="charSelect">
+            <div class="charCardm">
+                
+                <img src="./assets/PlayerBoySpacesuit.png" alt="">
+                <button class="charBtn" data-gender="male">MALE</button>
+            </div>
+            <div class="charCardf">
+                
+                <img src="./assets/PlayerGirlSpacesuit.png" alt="">
+                <button class="charBtn" data-gender="female">FEMALE</button>
+            </div>
+        </div>
+        
+
+        <!--NAME INPUT-->
+        <div class="namePanel" id="namePanel" style="display: none;">
+            <div class="nameContent">
+                <h2 id="selectedGender"></h2>
+                <h2>ENTER YOUR NAME CHARACTER</h2>
+                <input type="text" id="charName" placeholder="Character Name">
+                <button id="startBtn">START GAME</button>
+                <button id="exit">EXIT</button>
+            </div>
+        </div>
+    </div>
+
+    <!--GAME -->
+    <div id="gameContainer" style="display: none;">
+        <img src="" alt="" id="vngBackground">
+        <img src="" alt="" id="vngAvatar">
+        <div id="vngDialogue">
+            <div id="vngName"></div>
+            <div id="vngText"></div>
+            <div id="vngChoice"></div>
+            <button id="vngNextbtn">Next</button>
+        </div>
+    </div>
+
+    <div id="endPanel">
+        <div id="endBox">
+            <h2>THE END</h2>
+            <button id="playAgainbtn">PLAY AGAIN</button>
+            <a href="index.html"><button id="endExitbtn">EXIT</button></a>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
